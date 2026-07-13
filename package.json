@@ -1,0 +1,27 @@
+{
+	"name": "carmo-media-fix",
+	"version": "1.0.8",
+	"description": "Lists every registered image size (system, theme and plugins) and lets you disable the ones you don't need generated on upload.",
+	"main": "index.js",
+	"scripts": {
+		"start": "wp-scripts start",
+		"build": "wp-scripts build",
+		"prebuild": "npm version patch --no-git-tag-version && node scripts/sync-version.js",
+		"updateGIT": "node scripts/update-git.js",
+		"symlink": "node scripts/create-symlink.js",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"keywords": [
+		"media",
+		"images",
+		"thumbnails",
+		"cleanup",
+		"wp-cli"
+	],
+	"author": "carmopereira",
+	"license": "GPL-2.0-or-later",
+	"type": "commonjs",
+	"devDependencies": {
+		"@wordpress/scripts": "^32.6.0"
+	}
+}
