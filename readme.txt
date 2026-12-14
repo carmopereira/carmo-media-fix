@@ -3,7 +3,7 @@ Contributors: carmopereira
 Donate link: https://ko-fi.com/carmopereira
 Tags: media, images, thumbnails, cleanup, wp-cli
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Stable tag: 1.0.8
 Requires PHP: 7.4
 License: GPLv2 or later
@@ -46,6 +46,10 @@ Always take a full backup (database + `wp-content/uploads`) first. The list may 
 Not guaranteed 100%. WordPress doesn't store who called `add_image_size()`, so the plugin uses a heuristic based on when each size gets registered during the WordPress bootstrap.
 
 == Changelog ==
+
+= 1.0.8 =
+* Updated "Tested up to" to WordPress 7.2.
+* Completed the plugin header (Plugin URI, Author URI and Domain Path).
 
 = 1.0.5 =
 * Use `wp_delete_file()` instead of `unlink()` when deleting orphaned files, per WordPress coding standards.
