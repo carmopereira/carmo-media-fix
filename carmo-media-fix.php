@@ -3,8 +3,8 @@
  * Plugin Name: Carmo Media Fix
  * Plugin URI: https://github.com/carmopereira/carmo-media-fix
  * Description: Lists every registered image size (system, theme and plugins) and lets you disable the ones you don't need generated on upload.
- * Author: carmopereira
- * Author URI: https://profiles.wordpress.org/carmopereira/
+ * Author: carmo
+ * Author URI: https://carmo.pt
  * Version:           1.0.8
  * Requires at least: 6.0
  * Requires PHP: 7.4
